@@ -1,4 +1,4 @@
-FROM fluent/fluentd-kubernetes-daemonset:v1.20-debian-forward-amd64-1@sha256:86dfc99d17419064610310fcc24b5843b98f4ba24e5ff208240554a7a99ada51
+FROM fluent/fluentd-kubernetes-daemonset:v1.20-debian-forward-amd64-1@sha256:f7f5741fc5c736915ba032ba1397c1b75d8f1613ccb6ebe620bf947f0f94b05a
 
 USER root
 WORKDIR /
